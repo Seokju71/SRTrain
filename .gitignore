@@ -1,0 +1,45 @@
+# Build outputs
+/srtrain
+/srtrain-cli
+/dist/
+/output/
+*.app/
+*.dmg
+
+# External runtime assets (large binaries & models)
+/lib/*.dylib
+/lib/*.so
+/models/
+/ffmpeg
+/ffprobe
+
+# Runtime config
+/config.json
+
+# Test media & generated subtitles
+/*.mkv
+/*.mp4
+/*.mov
+/*.avi
+/*.webm
+/*.m4v
+/*.m4a
+/*.mp3
+/*.wav
+/*.flac
+/*.srt
+
+# Go test / coverage artifacts
+*.test
+*.out
+coverage.*
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+._*
